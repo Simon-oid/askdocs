@@ -1,6 +1,6 @@
 # askdocs eval report
 
-askdocs `v0.1.0-19-g5c3aa17-dirty`; corpus: cMCP cdb8852, cRAG a3d4815, embedder mxbai-embed-large; answer model: `local` at http://localhost:8081/v1; judge: `qwen2.5-7b-instruct-q4_k_m`; top_k 5; run 2026-11-17 01:04.
+askdocs `v0.1.0-19-g9da5c20-dirty`; corpus: cMCP cdb8852, cRAG c307042, embedder mxbai-embed-large; answer model: `local` at http://localhost:8081/v1; judge: `qwen2.5-7b-instruct-q4_k_m`; top_k 5; run 2026-11-17 01:04.
 
 Means with bootstrap 95% intervals (10,000 resamples of the cases, seed 20261109).
 

@@ -77,11 +77,11 @@ All notable changes to askdocs. Dates are ISO 8601.
   within run-to-run noise (fence_forge last: 5/6 before, 4/6 and 6/6 after). No corpus passage or eval question
   contains one, so the main eval's prompts are unchanged.
 
-- Retrieval reads crag-mcp's `structuredContent` (cMCP `17599fb`) instead
+- Retrieval reads crag-mcp's `structuredContent` (cMCP `adee147`) instead
   of regex-parsing the text items; the regex stays as the fallback for an
   older crag-mcp. An empty index fails with a message saying so (it was
   an "unexpected crag_search item").
-- Docker image builds crag-mcp at cMCP `17599fb`. The `CPATH` workaround
+- Docker image builds crag-mcp at cMCP `adee147`. The `CPATH` workaround
   for the SQLite header is gone (fixed upstream in `3c0e5d4`). The corpus
   pins, and so the eval baseline, are unchanged.
 

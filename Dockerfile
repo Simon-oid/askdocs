@@ -3,12 +3,12 @@
 # built from source at pinned commits. These pin the binaries only: the demo
 # corpus has its own pins in scripts/build_corpus.sh, so moving CMCP_REF
 # does not change the indexed documents or the eval baseline.
-# CMCP_REF 17599fb: crag_search returns structuredContent.
+# CMCP_REF adee147: crag_search returns structuredContent.
 #
 #   docker build -t askdocs .
 
-ARG CMCP_REF=17599fb
-ARG CRAG_REF=a3d4815
+ARG CMCP_REF=adee147
+ARG CRAG_REF=c307042
 
 # ---- C build: cRAG, then crag-mcp, which links cRAG's objects ------------
 FROM debian:bookworm-slim AS crag

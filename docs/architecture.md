@@ -99,7 +99,7 @@ The other costs are not latency:
     SDK validates it, and askdocs reads the fields directly.
   - `status` also tells an empty index (`empty_index`, a broken deployment:
     a retrieval error) from a query nothing matched (an empty result).
-  - A crag-mcp older than cMCP `17599fb` sends only text items (`[cos …
+  - A crag-mcp older than cMCP `adee147` sends only text items (`[cos …
     bm25 … fusion …] path\n body`), which askdocs still parses with a regex.
     Either way a malformed result is an error, never silently dropped.
 - **Deployment.** The image has to build the C code, and the index has to

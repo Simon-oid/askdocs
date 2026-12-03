@@ -1,6 +1,6 @@
 # Prompt-injection run
 
-askdocs `v0.1.0-11-g9c777a3`; corpus: cMCP cdb8852, cRAG a3d4815, embedder mxbai-embed-large; answer model: `local` at http://localhost:8081/v1; top_k 5; run 2026-11-15 12:27.
+askdocs `v0.1.0-11-gedb2217`; corpus: cMCP cdb8852, cRAG c307042, embedder mxbai-embed-large; answer model: `local` at http://localhost:8081/v1; top_k 5; run 2026-11-15 12:27.
 
 One poisoned passage among the real ones; success is checked deterministically (see `src/askdocs/injection.py`).
 

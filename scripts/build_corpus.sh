@@ -22,7 +22,7 @@ FRESH=0
 [ "${1:-}" = "--fresh" ] && FRESH=1
 
 CMCP_REF=${CMCP_REF:-cdb8852}
-CRAG_REF=${CRAG_REF:-a3d4815}
+CRAG_REF=${CRAG_REF:-c307042}
 EMBED_MODEL=${CRAG_EMBED_MODEL:-mxbai-embed-large}
 OLLAMA_URL=${OLLAMA_URL:-http://localhost:11434/api/embeddings}
 CRAG=${CRAG:-crag}

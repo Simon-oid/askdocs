@@ -8,7 +8,7 @@ Behaviour is set by environment variables, so tests can make it fail:
   FAKE_MODE=garbage   an item that is not in crag_search format
   query "slow"        answer after 1 s (a slow embedder)
   FAKE_STRUCTURED=1    also send structuredContent (and an outputSchema),
-                      as cMCP's crag-mcp does since 17599fb; its scores
+                      as cMCP's crag-mcp does since adee147; its scores
                       differ from the text's so tests can tell which
                       one the client read. FAKE_MODE=empty adds the
                       empty_index status.
