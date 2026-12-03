@@ -17,6 +17,7 @@ from opentelemetry import propagate, trace
 from opentelemetry.context import Context
 from pydantic import BaseModel, Field, field_validator
 
+from . import __version__
 from .access import ApiKeys, RateLimiter
 from .config import Settings
 from .llm import LLM, make_llm
@@ -196,7 +197,7 @@ def create_app(settings: Settings | None = None, *, retriever: Retriever | None 
             if own_llm:
                 await app.state.llm.aclose()
 
-    app = FastAPI(title="askdocs", version="0.1.0", lifespan=lifespan)
+    app = FastAPI(title="askdocs", version=__version__, lifespan=lifespan)
     app.add_middleware(BodyLimit)
     slots = Slots(s.max_concurrent)
     keys = ApiKeys.parse(s.api_keys)

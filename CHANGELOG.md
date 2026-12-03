@@ -4,6 +4,12 @@ All notable changes to askdocs. Dates are ISO 8601.
 
 ## Unreleased
 
+## 0.2.0 — 2026-12-03
+
+Access control and in-place index updates for the service; a harder,
+53-question evaluation with per-sentence attribution, a prompt-injection
+run and a hosted 120B baseline.
+
 - Eval: 8 more questions that need two documents (53 in all, 13 multi).
   On them the top 5 passages hold only 0.73 of the key facts, so for
   multi-document questions retrieval loses facts too, not only reading.

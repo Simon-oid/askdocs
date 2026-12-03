@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "askdocs"
-version = "0.1.0"
+version = "0.2.0"
 description = "Question answering over a document corpus, with cited sources, streamed over SSE."
 readme = "README.md"
 requires-python = ">=3.11"
